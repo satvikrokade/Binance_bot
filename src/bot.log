@@ -1,0 +1,189 @@
+2025-12-12 11:45:15,253 INFO client_wrapper: REQUEST POST https://testnet.binancefuture.com/fapi/v1/order {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'reduceOnly': 'false', 'timestamp': 1765520115253, 'recvWindow': 5000, 'signature': '9ffb25c399f624ed80a8e8b1fc971169ea356d3dfd6ea554b74b98f3a18c66aa'}
+2025-12-12 11:45:16,057 INFO client_wrapper: RESPONSE 401 {"code":-2014,"msg":"API-key format invalid."}
+2025-12-12 11:45:16,058 ERROR client_wrapper: HTTP request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&reduceOnly=false&timestamp=1765520115253&recvWindow=5000&signature=9ffb25c399f624ed80a8e8b1fc971169ea356d3dfd6ea554b74b98f3a18c66aa
+Traceback (most recent call last):
+  File "C:\Python projects\Satvik_binance_bot\src\client_wrapper.py", line 66, in _request
+    resp.raise_for_status()
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&reduceOnly=false&timestamp=1765520115253&recvWindow=5000&signature=9ffb25c399f624ed80a8e8b1fc971169ea356d3dfd6ea554b74b98f3a18c66aa
+2025-12-12 11:45:16,061 ERROR orders: Failed to place order: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&reduceOnly=false&timestamp=1765520115253&recvWindow=5000&signature=9ffb25c399f624ed80a8e8b1fc971169ea356d3dfd6ea554b74b98f3a18c66aa
+Traceback (most recent call last):
+  File "C:\Python projects\Satvik_binance_bot\src\orders.py", line 61, in _execute_order
+    result = self.client.signed_post(path, params=params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\src\client_wrapper.py", line 77, in signed_post
+    return self._request("POST", path, params=params, signed=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\src\client_wrapper.py", line 66, in _request
+    resp.raise_for_status()
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&reduceOnly=false&timestamp=1765520115253&recvWindow=5000&signature=9ffb25c399f624ed80a8e8b1fc971169ea356d3dfd6ea554b74b98f3a18c66aa
+2025-12-12 11:45:16,063 ERROR root: Order failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&reduceOnly=false&timestamp=1765520115253&recvWindow=5000&signature=9ffb25c399f624ed80a8e8b1fc971169ea356d3dfd6ea554b74b98f3a18c66aa
+2025-12-12 11:56:06,031 INFO client_wrapper: REQUEST POST https://testnet.binancefuture.com/fapi/v1/order {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'reduceOnly': 'false', 'timestamp': 1765520766031, 'recvWindow': 5000, 'signature': 'b492ae7cfb6b755b59c56cf52de8c7ec1772d38e55442923bd6c58946058d8a8'}
+2025-12-12 11:56:06,596 INFO client_wrapper: RESPONSE 401 {"code":-2014,"msg":"API-key format invalid."}
+2025-12-12 11:56:06,597 ERROR client_wrapper: HTTP request failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&reduceOnly=false&timestamp=1765520766031&recvWindow=5000&signature=b492ae7cfb6b755b59c56cf52de8c7ec1772d38e55442923bd6c58946058d8a8
+Traceback (most recent call last):
+  File "C:\Python projects\Satvik_binance_bot\src\client_wrapper.py", line 66, in _request
+    resp.raise_for_status()
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&reduceOnly=false&timestamp=1765520766031&recvWindow=5000&signature=b492ae7cfb6b755b59c56cf52de8c7ec1772d38e55442923bd6c58946058d8a8
+2025-12-12 11:56:06,601 ERROR orders: Failed to place order: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&reduceOnly=false&timestamp=1765520766031&recvWindow=5000&signature=b492ae7cfb6b755b59c56cf52de8c7ec1772d38e55442923bd6c58946058d8a8
+Traceback (most recent call last):
+  File "C:\Python projects\Satvik_binance_bot\src\orders.py", line 61, in _execute_order
+    result = self.client.signed_post(path, params=params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\src\client_wrapper.py", line 77, in signed_post
+    return self._request("POST", path, params=params, signed=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\src\client_wrapper.py", line 66, in _request
+    resp.raise_for_status()
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&reduceOnly=false&timestamp=1765520766031&recvWindow=5000&signature=b492ae7cfb6b755b59c56cf52de8c7ec1772d38e55442923bd6c58946058d8a8
+2025-12-12 11:56:06,602 ERROR root: Order failed: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&reduceOnly=false&timestamp=1765520766031&recvWindow=5000&signature=b492ae7cfb6b755b59c56cf52de8c7ec1772d38e55442923bd6c58946058d8a8
+2025-12-12 12:35:33,720 INFO: REQUEST POST http://localhost:5001/fapi/v1/order {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'reduceOnly': 'false'}
+2025-12-12 12:35:37,832 ERROR: HTTP request failed
+Traceback (most recent call last):
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\connectionpool.py", line 493, in _make_request
+    conn.request(
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\connection.py", line 500, in request
+    self.endheaders()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\http\client.py", line 1298, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\http\client.py", line 1058, in _send_output
+    self.send(msg)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\http\client.py", line 996, in send
+    self.connect()
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\connection.py", line 331, in connect
+    self.sock = self._new_conn()
+                ^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\connection.py", line 219, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: HTTPConnection(host='localhost', port=5001): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='localhost', port=5001): Max retries exceeded with url: /fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&reduceOnly=false (Caused by NewConnectionError("HTTPConnection(host='localhost', port=5001): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Python projects\Satvik_binance_bot\src\client_wrapper.py", line 23, in _request
+    resp = self.session.post(url, params=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\requests\sessions.py", line 637, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\requests\adapters.py", line 677, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPConnectionPool(host='localhost', port=5001): Max retries exceeded with url: /fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&reduceOnly=false (Caused by NewConnectionError("HTTPConnection(host='localhost', port=5001): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2025-12-12 12:35:37,838 ERROR: Failed to place order: HTTPConnectionPool(host='localhost', port=5001): Max retries exceeded with url: /fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&reduceOnly=false (Caused by NewConnectionError("HTTPConnection(host='localhost', port=5001): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+Traceback (most recent call last):
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\connectionpool.py", line 493, in _make_request
+    conn.request(
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\connection.py", line 500, in request
+    self.endheaders()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\http\client.py", line 1298, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\http\client.py", line 1058, in _send_output
+    self.send(msg)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\http\client.py", line 996, in send
+    self.connect()
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\connection.py", line 331, in connect
+    self.sock = self._new_conn()
+                ^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\connection.py", line 219, in _new_conn
+    raise NewConnectionError(
+urllib3.exceptions.NewConnectionError: HTTPConnection(host='localhost', port=5001): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\urllib3\util\retry.py", line 519, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='localhost', port=5001): Max retries exceeded with url: /fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&reduceOnly=false (Caused by NewConnectionError("HTTPConnection(host='localhost', port=5001): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Python projects\Satvik_binance_bot\src\orders.py", line 61, in _execute_order
+    result = self.client.post(path, params=params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\src\client_wrapper.py", line 38, in post
+    return self._request("POST", path, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\src\client_wrapper.py", line 23, in _request
+    resp = self.session.post(url, params=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\requests\sessions.py", line 637, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python projects\Satvik_binance_bot\venv\Lib\site-packages\requests\adapters.py", line 677, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPConnectionPool(host='localhost', port=5001): Max retries exceeded with url: /fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&reduceOnly=false (Caused by NewConnectionError("HTTPConnection(host='localhost', port=5001): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+2025-12-12 12:42:40,215 INFO: REQUEST POST http://localhost:5001/fapi/v1/order {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'reduceOnly': 'false'}
+2025-12-12 12:42:42,274 INFO: RESPONSE 200 {"executedQty":0.001,"orderId":"fbd95ab3","origQty":0.001,"price":null,"side":"BUY","status":"FILLED","stopPrice":null,"symbol":"BTCUSDT","type":"MARKET","updateTime":1765523562273}
+
+2025-12-12 12:42:42,274 INFO: Order placed: {'executedQty': 0.001, 'orderId': 'fbd95ab3', 'origQty': 0.001, 'price': None, 'side': 'BUY', 'status': 'FILLED', 'stopPrice': None, 'symbol': 'BTCUSDT', 'type': 'MARKET', 'updateTime': 1765523562273}
